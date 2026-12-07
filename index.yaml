@@ -504,6 +504,16 @@ entries:
     version: 0.1.1
   ziti-controller:
   - apiVersion: v2
+    appVersion: 2.0.9
+    created: "2026-12-07T15:25:34.217682984Z"
+    description: Host an OpenZiti controller in Kubernetes
+    digest: c2ce87b4d73171570f83ed065a669460d0399327bc36df8c0268f1ae282b2e55
+    name: ziti-controller
+    type: application
+    urls:
+    - https://github.com/openziti/helm-charts/releases/download/ziti-controller-3.4.2/ziti-controller-3.4.2.tgz
+    version: 3.4.2
+  - apiVersion: v2
     appVersion: 2.0.8
     created: "2026-10-29T16:51:12.256674063Z"
     description: Host an OpenZiti controller in Kubernetes
@@ -3048,6 +3058,16 @@ entries:
     version: 0.3.5
   ziti-router:
   - apiVersion: v2
+    appVersion: 2.0.9
+    created: "2026-12-07T15:25:34.607231128Z"
+    description: Host an OpenZiti router in Kubernetes
+    digest: 98eabb9cb2d89e8bac8b8b80506908843cb0cd3165d868add41f1b65c4c445fd
+    name: ziti-router
+    type: application
+    urls:
+    - https://github.com/openziti/helm-charts/releases/download/ziti-router-3.0.6/ziti-router-3.0.6.tgz
+    version: 3.0.6
+  - apiVersion: v2
     appVersion: 2.0.8
     created: "2026-10-29T16:51:12.476560983Z"
     description: Host an OpenZiti router in Kubernetes
@@ -4019,4 +4039,4 @@ entries:
     urls:
     - https://github.com/openziti/helm-charts/releases/download/zrok2-1.0.0/zrok2-1.0.0.tgz
     version: 1.0.0
-generated: "2026-10-29T16:51:12.477669032Z"
+generated: "2026-12-07T15:25:34.607767181Z"
