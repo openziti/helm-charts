@@ -1,6 +1,6 @@
 apiVersion: v2
-appVersion: 2.0.8
+appVersion: 2.0.9
 description: Host an OpenZiti controller in Kubernetes
 name: ziti-controller
 type: application
-version: 3.4.1
+version: 3.4.2
