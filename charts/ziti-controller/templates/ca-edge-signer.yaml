@@ -19,6 +19,7 @@ apiVersion: cert-manager.io/v1
 kind: Certificate
 metadata:
   name: {{ include "ziti-controller.fullname" . }}-edge-root-cert
+  namespace: {{ .Release.Namespace }}
   labels:
     {{- include "ziti-controller.labels" . | nindent 4 }}
 spec:
@@ -45,6 +46,7 @@ apiVersion: cert-manager.io/v1
 kind: Issuer
 metadata:
   name: {{ include "ziti-controller.fullname" . }}-edge-root-issuer
+  namespace: {{ .Release.Namespace }}
   labels:
     {{- include "ziti-controller.labels" . | nindent 4 }}
 spec:
@@ -91,6 +93,7 @@ apiVersion: cert-manager.io/v1
 kind: Certificate
 metadata:
   name: {{ include "ziti-controller.fullname" . }}-edge-signer-cert
+  namespace: {{ .Release.Namespace }}
   labels:
     {{- include "ziti-controller.labels" . | nindent 4 }}
 spec:
@@ -127,6 +130,7 @@ apiVersion: cert-manager.io/v1
 kind: Issuer
 metadata:
   name: {{ include "ziti-controller.fullname" . }}-edge-signer-issuer
+  namespace: {{ .Release.Namespace }}
   labels:
     {{- include "ziti-controller.labels" . | nindent 4 }}
 spec:
@@ -139,6 +143,7 @@ apiVersion: cert-manager.io/v1
 kind: Certificate
 metadata:
   name: {{ include "ziti-controller.fullname" . }}-admin-client-cert
+  namespace: {{ .Release.Namespace }}
   labels:
     {{- include "ziti-controller.labels" . | nindent 4 }}
 spec:
